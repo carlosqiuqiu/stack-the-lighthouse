@@ -1,0 +1,6 @@
+*.bak*
+.douyin-*
+*.zip
+state.json
+*-meta.json
+.DS_Store
